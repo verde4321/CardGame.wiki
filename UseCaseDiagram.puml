@@ -7,20 +7,28 @@ center header CardGame UseCases
 
 actor User
 rectangle Application {
-  User --> (Login/Out)
+  User --> (Login)
   User --> (Play)
-  (Play) ..> Games : use
   rectangle Games {
     (Mau-Mau)
     (Skart)
   }
+  (Play) ..> Games : use
   (Play) ..> (Singleplayer) : use
   (Play) ..> (Multiplayer) : use
-  User -> (Create Games)
+  User --> (Create Games)
+  (Create Games) ..> Games : new
+  (Create Games) ..> Games : new
   User --> (Socialize)
-  (Socialize) .> User : with
-  User -> (View Credits)
-  User -> (Edit Settings)
+  (Socialize) ..> User : with
+  User --> (Settings)
+  (Settings) --> (Change Language)
+  (Settings) --> (Contact)
+  (Settings) --> (Terms of Use)
+  (Settings) --> (Privacy Policy)
+  (Settings) --> (Logout)
+  (Settings) --> (Edit Account)
+  (Settings) --> (Change Color Scheme)
   User --> (Navigate)
 }
 @enduml
