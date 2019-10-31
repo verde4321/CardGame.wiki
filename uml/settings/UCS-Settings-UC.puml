@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+center header
+
+CardGame Use Case Diagram
+Detailed Diagram of Use Case "View/Change Settings"
+end header
+
+:User: as user
+
+rectangle Application as App {
+    rectangle Settings {
+        (Change Language) as lang
+        (View Terms of Use) as tos
+        (View Privacy Policy) as pp
+        (Logout) as logout
+        (Edit Account) as account
+        (Change Color Scheme) as color
+    }
+}
+
+user -- lang
+user -- tos
+user -- pp
+user -- logout
+user -- account
+user -- color
+@enduml

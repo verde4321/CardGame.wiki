@@ -1,12 +1,58 @@
-# 1 Change of Configuration Options
+# 1 View and Change of Settings
 
 ## 1.1 Description
->short description 
+The Use Case "View/Change Settings" is a collection of Use Cases individual to each Setting that can be viewed and or changed.  
+This includes inter alia, Display Options, Legal Texts and Account Options.
+
+![Activity Diagram for Settings](UCS-Settings-UC.png)
 
 # 2 Flow of Events
-## 2.1 Basic Flow
-- User does smth
-- step by step what happens
+The following flows assume the User is currently viewing the Settings Menu
+
+## 2.1 Change Language Flow
+- User selects "Change Language" Option
+- User gets presented a List of supported Languages.
+- User selects a Language
+- Language gets changed if it is not identical to the one currently in use
+- User gets returned to the Settings Menu
+
+The User can cancel the Flow and return to the Settings Menu at any Point before selecting a new Language.
+
+## 2.2 View Privacy Policy Flow
+- User selects "View Privacy Policy" Option
+- User gets shown the Privacy Policy of the Application.
+- User can optionally click on a link referring them to the Privacy Policy of Google and returns to the Privacy Policy of the Application afterwards
+- User closes the Privacy Policy of the Application and returns to the Settings Menu
+
+The User can cancel the Flow and return to the Settings Menu or close the Application at any Point.
+
+## 2.3 Logout Flow
+- User selects "Logout" Option
+- The User is asked to confirm this action with a prompt
+- The Application contacts the Server to request an invalidation of the current accessToken linked to the Account
+- If the invalidation is successful the User gets logged out of the Account
+- If the invalidation fails the User gets shown an Error Message informing him of the Reason 
+
+The "Logout" Option is only available if the User is currently logged in with an account, it is grayed out otherwise.  
+The User can abort the Flow using the confirmation Prompt.
+
+## 2.4 Edit Account Flow
+- User selects "Edit Account" Option
+- The User is asked to Enter a new Username with a prompt
+- The Application contacts the Server to request a change of the Username of the Account
+- If the change is successful the User is returned to the Settings Menu
+- If the change fails the User gets shown an Error Message informing him of the Reason 
+
+The User can abort the Flow using the confirmation Prompt.
+
+## 2.5 Change Color Scheme Flow
+- User selects "Change Color Scheme" Option
+- User gets presented a List of available Color Schemes.
+- User selects a Color Scheme
+- Color Scheme gets changed if it is not identical to the one currently in use
+- User gets return to the the Settings Menu
+
+The User can cancel the Flow and return to the Settings Menu at any Point before selecting a new Color Scheme.
 
 ### 2.1.1 Activity Diagram
 ![Activity Diagram for Settings](xxx.png)
