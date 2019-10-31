@@ -1,0 +1,11 @@
+@startuml
+start
+:Show Language List;
+:User selects Language;
+if (Selected Language already active?) then (yes)
+else (no)
+  :Change current Language to selected;
+endif
+:Show Settings Menu;
+stop
+@enduml
