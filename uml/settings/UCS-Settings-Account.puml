@@ -11,7 +11,7 @@ start
 :Request Username Change from Server;
 if (successful?) then (yes)
 else (no)
-    :show Error Message;
+    :Show Error Message;
 endif
 :Show Settings Menu;
 stop

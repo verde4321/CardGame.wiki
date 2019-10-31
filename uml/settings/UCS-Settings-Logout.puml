@@ -13,7 +13,7 @@ if (User is logged in) then (yes)
         if (successful?) then (yes)
             :Remove Account from Application;
         else (no)
-            :show Error Message;
+            :Show Error Message;
         endif
      else (no)
      endif
