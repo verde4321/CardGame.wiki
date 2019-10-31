@@ -1,0 +1,19 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+View Privacy Policy
+
+end header
+
+start
+:Show Privacy Policy;
+while (User wants to view Google Privacy Policy?) is (yes)
+    :Show Google Privacy Policy;
+    :User closes Google Privacy Policy;
+    :Show Privacy Policy;
+endwhile (no)
+:User closes Privacy Policy;
+:Show Settings Menu;
+stop
+@enduml
