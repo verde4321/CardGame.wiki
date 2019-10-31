@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+center header
+
+CardGame Use Case Diagram
+Overview
+end header
+
+:User: as user
+
+rectangle Application {
+  (Login) as login
+  (Play Mau-Mau) as mm
+  (Play Skart) as skart
+  (Create Multiplayer Game) as mp
+  (Socialize) as social
+  (View Leaderboards) as lb
+  (View/Change Settings) as settings
+  (Navigate the Application) as nav
+}
+
+social ..> user : <<with>>
+user -- settings
+user -- nav
+user -- login
+user -- mm
+user -- skart
+user -- mp
+user -- social
+user -- lb
+@enduml
