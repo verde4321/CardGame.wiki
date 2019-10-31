@@ -1,4 +1,11 @@
 @startuml
+center header
+CardGame
+Activity Diagram
+Change Language
+
+end header
+
 start
 :Show Language List;
 :User selects Language;
