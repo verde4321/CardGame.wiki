@@ -4,7 +4,7 @@
 The Use Case "View/Change Settings" is a collection of Use Cases individual to each Setting that can be viewed and or changed.  
 This includes inter alia, Display Options, Legal Texts and Account Options.
 
-![Activity Diagram for Settings](UCS-Settings-UC.png)
+![](uml/settings/UCS-Settings-UC.png "Activity Diagram for Settings")
 
 # 2 Flow of Events
 The following flows assume the User is currently viewing the Settings Menu
@@ -55,7 +55,11 @@ The User can abort the Flow using the confirmation Prompt.
 The User can cancel the Flow and return to the Settings Menu at any Point before selecting a new Color Scheme.
 
 ### 2.1.1 Activity Diagram
-![Activity Diagram for Settings](xxx.png)
+![](uml/settings/UCS-Settings-Language.png "Activity Diagram for Change Language")
+![](uml/settings/UCS-Settings-PP.png "Activity Diagram for View Privacy Policy")
+![](uml/settings/UCS-Settings-Logout.png "Activity Diagram for Logout")
+![](uml/settings/UCS-Settings-Account.png "Activity Diagram for Edit Account")
+![](uml/settings/UCS-Settings-Color.png "Activity Diagram for Change Color Scheme")
 
 ### 2.1.2 Mock-up
 ![Mock-up for Settings](xxx.png)

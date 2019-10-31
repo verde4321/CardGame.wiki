@@ -1,0 +1,23 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Logout
+
+end header
+
+start
+if (User is logged in) then (yes)
+    if (Confirm Logout) then (yes)
+        :Request Logout from Server;
+        if (successful?) then (yes)
+            :Remove Account from Application;
+        else (no)
+            :show Error Message;
+        endif
+     else (no)
+     endif
+else (no)
+endif
+stop
+@enduml

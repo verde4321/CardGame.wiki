@@ -1,0 +1,18 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Change Color Scheme
+
+end header
+
+start
+:Show Color Scheme List;
+:User selects Color Scheme;
+if (Selected Color Scheme already active?) then (yes)
+else (no)
+  :Change current Color Scheme to selected;
+endif
+:Show Settings Menu;
+stop
+@enduml

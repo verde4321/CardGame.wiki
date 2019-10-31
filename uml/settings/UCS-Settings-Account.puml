@@ -1,0 +1,18 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Edit Account
+
+end header
+
+start
+:Show prompt to enter new Username;
+:Request Username Change from Server;
+if (successful?) then (yes)
+else (no)
+    :show Error Message;
+endif
+:Show Settings Menu;
+stop
+@enduml
