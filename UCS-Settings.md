@@ -1,10 +1,7 @@
 # 1 View and Change of Settings
 
-## 1.1 Description
 The Use Case "View/Change Settings" is a collection of Use Cases individual to each Setting that can be viewed and or changed.  
 This includes inter alia, Display Options, Legal Texts and Account Options.
-
-![](uml/settings/UCS-Settings-UC.png "Activity Diagram for Settings")
 
 # 2 Flow of Events
 The following flows assume the User is currently viewing the Settings Menu
@@ -54,13 +51,18 @@ The User can abort the Flow using the confirmation Prompt.
 
 The User can cancel the Flow and return to the Settings Menu at any Point before selecting a new Color Scheme.
 
-### 2.1.1 Activity Diagram
+# 3 Activity Diagrams
+The Activity of the Collecting Use Case:
+![](uml/settings/UCS-Settings-UC.png "Activity Diagram for Settings")
+
+The Activity Diagrams for the specific Use Cases:
 ![](uml/settings/UCS-Settings-Language.png "Activity Diagram for Change Language")
 ![](uml/settings/UCS-Settings-PP.png "Activity Diagram for View Privacy Policy")
 ![](uml/settings/UCS-Settings-Logout.png "Activity Diagram for Logout")
 ![](uml/settings/UCS-Settings-Account.png "Activity Diagram for Edit Account")
 ![](uml/settings/UCS-Settings-Color.png "Activity Diagram for Change Color Scheme")
 
+<!---
 ### 2.1.2 Mock-up
 ![Mock-up for Settings](xxx.png)
 
@@ -76,21 +78,24 @@ Feature: Change Settings
     When I press the "color" button
     Then something happens
 ```
+-->
 
 <!---
 ## 2.2 Alternative Flows
 (n/a)
--->
 
 # 3 Special Requirements
 (n/a)
+-->
 
 # 4 Preconditions
 ## 4.1 Starting the application
 The user has to start the app and has to have navigated to the Settings menu.
 
+<!---
 # 5 Postconditions
 (n/a)
+-->
  
-# 6 Extension Points
+# 5 Extension Points
 Every Item that gets added to the Settings will have to receive a Scenario or Flow

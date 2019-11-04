@@ -1,0 +1,35 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Create Multiplayer Game
+
+end header
+
+start
+:User selects Option;
+:User chooses Game Type from list presented to him;
+:Chosen Game determines required Players;
+
+if (AI available for chosen Game?) then (yes)
+    :User may select to fill up required Player Slots with AI based Opponents;
+else (no)
+endif
+
+repeat
+    :Wait for Player to join;
+    if (Minimum Player count reached?) then (yes)
+        if (Maximum Player count reached?) then (yes)
+            :The Game starts;
+            stop
+        elseif (User chooses to start the Game?) then (yes)
+            :The Game starts;
+            stop
+        else (no)
+        endif
+    else (no)
+    endif
+repeat while
+->no;
+
+@enduml
