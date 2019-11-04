@@ -30,6 +30,4 @@ repeat
     else (no)
     endif
 repeat while
-->no;
-
 @enduml
