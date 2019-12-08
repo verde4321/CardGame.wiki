@@ -1,0 +1,19 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Basic Gameplay features
+Draw Cards
+
+end header
+
+start
+:User puts his finger on a CardStack;
+if(Cards can be drawn?) then (yes)
+:User drags his finger across the Screen;
+:A Card is drawn from the Stack;
+:The drawn Card follows the finger;
+else (no)
+endif
+stop
+@enduml

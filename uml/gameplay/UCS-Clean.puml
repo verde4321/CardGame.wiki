@@ -1,0 +1,19 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Basic Gameplay features
+Clean Table
+
+end header
+
+start
+:User drags a Card across the Screen;
+:User releases the Card;
+if(Can Card be placed there?) then (yes)
+:Card is placed;
+else (no)
+:Card is returned to its original Location;
+endif
+stop
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Basic Gameplay features
+Play Cards
+
+end header
+
+start
+:User puts his finger on a Card;
+:Moves the Card over a CardStack;
+:User removes his finger from the Screen;
+if(Card can be put on the CardStack?) then (yes)
+:The Card is added to the Stack;
+else (no)
+endif
+stop
+@enduml

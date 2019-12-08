@@ -62,24 +62,6 @@ The User can cancel the Flow and return to the Settings Menu at any Point before
 ![](uml/settings/UCS-Settings-Color.png "Activity Diagram for Change Color Scheme")
 
 <!---
-### 2.1.2 Mock-up
-![Mock-up for Settings](xxx.png)
-
-### 2.1.3 Narrative
-```gherkin
-Feature: Change Settings
-
-  Background:
-    I started the application
-
-  Scenario: open new operation dialog
-    Given I am on the "Settings" page
-    When I press the "color" button
-    Then something happens
-```
--->
-
-<!---
 ## 2.2 Alternative Flows
 (n/a)
 

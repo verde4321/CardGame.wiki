@@ -7,23 +7,54 @@ Use Case Diagram
 Overview
 end header
 
+
 :User: as user
 
 rectangle Application {
-  (Login) as login
   (Play Mau-Mau) as mm
   (Play Skart) as skart
-  (Create Multiplayer Game) as mp
-  (Socialize) as social
-  (View Leaderboards) as lb
-  (View/Change Settings) as settings
+
   (Navigate the Application) as nav
+
+  rectangle Social_Interaction {
+    (Create Multiplayer Game) as mp
+    (Socialize) as social
+    (View Leaderboards) as lb
+  }
+
+  rectangle Settings {
+      (Change Language) as lang
+      (View Terms of Use) as tos #DarkSeaGreen
+      (View Privacy Policy) as pp #DarkSeaGreen
+      (Login/ Logout) as logout
+      (Edit Account) as account
+      (Change Color Scheme) as color
+
+      user -- lang
+      user -- tos
+      user -- pp
+      user -- logout
+      user -- account
+      user -- color
+  }
+
+  rectangle GamePlay {
+      (View Cards) as view #DarkSeaGreen
+      (Move Cards) as move #DarkSeaGreen
+      (Draw Cards) as draw
+      (Play Cards) as play #DarkSeaGreen
+      (Clean Table) as clean #DarkSeaGreen
+
+      user -- view
+      user -- move
+      user -- draw
+      user -- play
+      user -- clean
+  }
 }
 
 social ..> user : <<with>>
-user -- settings
 user -- nav
-user -- login
 user -- mm
 user -- skart
 user -- mp

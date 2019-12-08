@@ -1,0 +1,27 @@
+@startuml
+left to right direction
+center header
+
+CardGame
+Use Case Diagram
+Detailed Diagram of Use Case "Basic Gameplay features"
+end header
+
+:User: as user
+
+rectangle Application as App {
+    rectangle GamePlay {
+        (View Cards) as view
+        (Move Cards) as move
+        (Draw Cards) as draw
+        (Play Cards) as play
+        (Clean Table) as clean
+    }
+}
+
+user -- view
+user -- move
+user -- draw
+user -- play
+user -- clean
+@enduml

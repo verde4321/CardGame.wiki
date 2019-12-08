@@ -1,0 +1,15 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Basic Gameplay features
+Move Cards
+
+end header
+
+start
+:User puts his finger on a Card;
+:User drags his finger across the Screen;
+:The Card follows the finger;
+stop
+@enduml

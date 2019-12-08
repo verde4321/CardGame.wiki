@@ -1,0 +1,17 @@
+@startuml
+center header
+CardGame
+Activity Diagram
+Basic Gameplay features
+View Cards
+
+end header
+
+start
+fork
+:User is shown his Cards;
+fork again
+:User is shown Cards on the Table;
+end fork
+stop
+@enduml
