@@ -11,11 +11,11 @@ end header
 
 rectangle Application as App {
     rectangle GamePlay {
-        (View Cards) as view
-        (Move Cards) as move
+        (View Cards) as view #DarkSeaGreen
+        (Move Cards) as move #DarkSeaGreen
         (Draw Cards) as draw
-        (Play Cards) as play
-        (Clean Table) as clean
+        (Play Cards) as play #DarkSeaGreen
+        (Clean Table) as clean #DarkSeaGreen
     }
 }
 
