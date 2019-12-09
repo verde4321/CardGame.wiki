@@ -12,7 +12,7 @@ end header
 rectangle Application as App {
     rectangle Settings {
         (Change Language) as lang
-        (View Terms of Use) as tos #DarkSeaGreen
+        (View Terms of Use) as tos
         (View Privacy Policy) as pp #DarkSeaGreen
         (Logout) as logout
         (Edit Account) as account
